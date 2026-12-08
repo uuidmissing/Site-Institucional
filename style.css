@@ -1,0 +1,20 @@
+ #sobre p {
+        font-family: 'Courier New', Courier, monospace;
+        padding: auto;
+        color:purple;
+    }
+
+    #servicos p {
+        font-family: 'Courier New', Courier, monospace;
+        color: blueviolet;
+    }
+
+    #contato {
+        color:blue;
+        padding: 30px 30px;
+        background-origin: padding-box;
+        border: 2px solid rgb(248, 5, 29);
+        border-radius: 8px;
+        background-color: rgb(26, 218, 38);
+
+    }
